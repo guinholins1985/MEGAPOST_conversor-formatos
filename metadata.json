@@ -1,0 +1,5 @@
+{
+  "name": "Conversor de Formatos de Imagem IA",
+  "description": "Um conversor de imagens inteligente que fornece informações sobre vários formatos de imagem usando a API Gemini. Selecione uma imagem, escolha um formato de destino e obtenha insights e uma conversão simulada.",
+  "requestFramePermissions": []
+}
